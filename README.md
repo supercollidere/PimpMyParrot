@@ -1,4 +1,4 @@
-# PlanToTravel
+# boilerplate
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
