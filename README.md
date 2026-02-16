@@ -1,4 +1,4 @@
-# boilerplate
+# friendle
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
