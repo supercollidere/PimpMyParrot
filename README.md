@@ -1,4 +1,4 @@
-# friendle
+# preexisting-objects
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
