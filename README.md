@@ -1,4 +1,4 @@
-# preexisting-objects
+# Pyaq
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
