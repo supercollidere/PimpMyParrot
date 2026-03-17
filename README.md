@@ -1,4 +1,4 @@
-# eguide
+# RuntimeChecker
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
