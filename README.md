@@ -1,4 +1,4 @@
-# RuntimeChecker
+# madever
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
