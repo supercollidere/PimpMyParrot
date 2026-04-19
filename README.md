@@ -1,4 +1,4 @@
-# deepmockinge
+# PimpMyParrot
 
 マストドンにカスタム絵文字でお絵かきできるツールです。
 
